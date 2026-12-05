@@ -191,7 +191,8 @@
    "2026-11-23": 41.5212,
    "2026-11-24": 40.2809,
    "2026-11-25": 39.9909,
-   "2026-12-02": 41.8662
+   "2026-12-02": 41.8662,
+   "2026-12-03": 42.4217
   },
   "IE00BDDRF478": {
    "2026-10-19": 12.3657,
@@ -369,7 +370,8 @@
    "2026-11-27": 41.7525,
    "2026-11-30": 41.771,
    "2026-12-02": 42.57,
-   "2026-12-01": 42.0845
+   "2026-12-01": 42.0845,
+   "2026-12-03": 42.64
   },
   "IE00B52MJY50": {
    "2026-10-19": 217.4331,
@@ -664,24 +666,11 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-03T19:49:21+00:00",
+  "updated": "2026-12-05T01:12:01+00:00",
   "log": [
-   "BCE: 39 tipos de cambio descargados",
-   "IE00B3WJKG14 (Finect): 2026-12-02 = 41.8662 EUR",
-   "IE00BDDRF478 (Yahoo IUCM.L): 1 fechas vacias rellenadas",
-   "IE00B6R52036 (Yahoo IAUP.L): 1 fechas vacias rellenadas",
-   "IE00B4L5YX21 (Yahoo IJPA.L): 1 fechas vacias rellenadas",
-   "IE00BKM4GZ66 (Yahoo EIMI.L): 1 fechas vacias rellenadas",
-   "IE0007987690 (Finect): 2026-12-02 = 42.57 EUR",
-   "IE0007987690 (Yahoo 0P00000RQ8.F): 1 fechas vacias rellenadas",
-   "IE00B52MJY50 (Yahoo CSPXJ.SW): 1 fechas vacias rellenadas",
-   "IE00B4LN9N13 (Yahoo 2B7C.DE): 1 fechas vacias rellenadas",
-   "IE00BF11F565 (Yahoo IEAA.L): 1 fechas vacias rellenadas",
-   "IE00BF3N7094 (Yahoo HIGH.L): 1 fechas vacias rellenadas",
-   "IE00B3VTMJ91 (Yahoo CBE3.L): 1 fechas vacias rellenadas",
-   "IE000JJPY166 (Yahoo YCSH.DE): 1 fechas vacias rellenadas",
-   "Indice MSCI World (ETF IWDA) (Yahoo IWDA.AS): 1 huecos rellenados",
-   "Indice S&P 500 (ETF SXR8) (Yahoo SXR8.DE): 1 huecos rellenados"
+   "BCE: 40 tipos de cambio descargados",
+   "IE00B3WJKG14 (Finect): 2026-12-03 = 42.4217 EUR",
+   "IE0007987690 (Finect): 2026-12-03 = 42.64 EUR"
   ]
  }
 }
